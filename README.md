@@ -535,7 +535,7 @@ Interested in:
 # 🔗 Connect With Me
 
 * **GitHub:** [Shreyansh01234](https://github.com/Shreyansh01234)
-* **LinkedIn:** [Add your LinkedIn profile URL here](https://www.linkedin.com/posts/shreyansh-pandey-224992338_machinelearning-datascience-predictiveanalytics-ugcPost-7489807058884648960-6iHN/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFTc07wByknWWplJEMFzNmhuguIHvgAltRQ)
+* **LinkedIn:** [click here for LinkedIn post](https://www.linkedin.com/posts/shreyansh-pandey-224992338_machinelearning-datascience-predictiveanalytics-ugcPost-7489807058884648960-6iHN/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFTc07wByknWWplJEMFzNmhuguIHvgAltRQ)
 
 ---
 
